@@ -1,0 +1,40 @@
+C:\Users\Aixa\Desktop\TUP\2C\ProgramacionII\Laboratorio_TP2\Gathospedaje\bin\Debug\Gathospedaje.exe.config
+C:\Users\Aixa\Desktop\TUP\2C\ProgramacionII\Laboratorio_TP2\Gathospedaje\bin\Debug\Gathospedaje.exe
+C:\Users\Aixa\Desktop\TUP\2C\ProgramacionII\Laboratorio_TP2\Gathospedaje\bin\Debug\Gathospedaje.pdb
+C:\Users\Aixa\Desktop\TUP\2C\ProgramacionII\Laboratorio_TP2\Gathospedaje\obj\Debug\Gathospedaje.csproj.AssemblyReference.cache
+C:\Users\Aixa\Desktop\TUP\2C\ProgramacionII\Laboratorio_TP2\Gathospedaje\obj\Debug\Gathospedaje.csproj.SuggestedBindingRedirects.cache
+C:\Users\Aixa\Desktop\TUP\2C\ProgramacionII\Laboratorio_TP2\Gathospedaje\obj\Debug\Gathospedaje.Properties.Resources.resources
+C:\Users\Aixa\Desktop\TUP\2C\ProgramacionII\Laboratorio_TP2\Gathospedaje\obj\Debug\Gathospedaje.csproj.GenerateResource.cache
+C:\Users\Aixa\Desktop\TUP\2C\ProgramacionII\Laboratorio_TP2\Gathospedaje\obj\Debug\Gathospedaje.csproj.CoreCompileInputs.cache
+C:\Users\Aixa\Desktop\TUP\2C\ProgramacionII\Laboratorio_TP2\Gathospedaje\obj\Debug\Gathospedaje.exe
+C:\Users\Aixa\Desktop\TUP\2C\ProgramacionII\Laboratorio_TP2\Gathospedaje\obj\Debug\Gathospedaje.pdb
+C:\Users\Aixa\Desktop\TUP\2C\ProgramacionII\Laboratorio_TP2\Gathospedaje\obj\Debug\Gathospedaje.Form1.resources
+C:\Users\Aixa\Desktop\TUP\2C\ProgramacionII\Laboratorio_TP2\Gathospedaje\obj\Debug\Gathospedaje.NuevoAlojamientoForm.resources
+C:\Users\Aixa\Desktop\TUP\2C\ProgramacionII\Laboratorio_TP2\Gathospedaje\obj\Debug\Gathospedaje.ClienteForm.resources
+C:\Users\Aixa\Desktop\TUP\2C\ProgramacionII\Laboratorio_TP2\Gathospedaje\obj\Debug\Gathospedaje.HabitacionForm.resources
+C:\Users\Aixa\Desktop\TUP\2C\ProgramacionII\Laboratorio_TP2\Gathospedaje\obj\Debug\Gathospedaje.ReservaForm.resources
+C:\Users\Aixa\Desktop\TUP\2C\ProgramacionII\Laboratorio_TP2\Gathospedaje\obj\Debug\Gathospedaje.VerPropiedadForm.resources
+C:\Users\Aixa\Desktop\TUP\2C\ProgramacionII\Laboratorio_TP2\Gathospedaje\obj\Debug\Gathospedaje.VerReservas.resources
+C:\Users\Aixa\Desktop\TUP\2C\ProgramacionII\Laboratorio_TP2\Gathospedaje\obj\Debug\Gathospedaje.ExportarReserva.resources
+C:\Users\Aixa\Desktop\TUP\Primer año\2C\ProgramacionII\Laboratorio_TP2\Gathospedaje\bin\Debug\Gathospedaje.exe.config
+C:\Users\Aixa\Desktop\TUP\Primer año\2C\ProgramacionII\Laboratorio_TP2\Gathospedaje\bin\Debug\Gathospedaje.exe
+C:\Users\Aixa\Desktop\TUP\Primer año\2C\ProgramacionII\Laboratorio_TP2\Gathospedaje\bin\Debug\Gathospedaje.pdb
+C:\Users\Aixa\Desktop\TUP\Primer año\2C\ProgramacionII\Laboratorio_TP2\Gathospedaje\obj\Debug\Gathospedaje.csproj.AssemblyReference.cache
+C:\Users\Aixa\Desktop\TUP\Primer año\2C\ProgramacionII\Laboratorio_TP2\Gathospedaje\obj\Debug\Gathospedaje.csproj.SuggestedBindingRedirects.cache
+C:\Users\Aixa\Desktop\TUP\Primer año\2C\ProgramacionII\Laboratorio_TP2\Gathospedaje\obj\Debug\Gathospedaje.ClienteForm.resources
+C:\Users\Aixa\Desktop\TUP\Primer año\2C\ProgramacionII\Laboratorio_TP2\Gathospedaje\obj\Debug\Gathospedaje.ExportarReserva.resources
+C:\Users\Aixa\Desktop\TUP\Primer año\2C\ProgramacionII\Laboratorio_TP2\Gathospedaje\obj\Debug\Gathospedaje.Form1.resources
+C:\Users\Aixa\Desktop\TUP\Primer año\2C\ProgramacionII\Laboratorio_TP2\Gathospedaje\obj\Debug\Gathospedaje.HabitacionForm.resources
+C:\Users\Aixa\Desktop\TUP\Primer año\2C\ProgramacionII\Laboratorio_TP2\Gathospedaje\obj\Debug\Gathospedaje.NuevoAlojamientoForm.resources
+C:\Users\Aixa\Desktop\TUP\Primer año\2C\ProgramacionII\Laboratorio_TP2\Gathospedaje\obj\Debug\Gathospedaje.Properties.Resources.resources
+C:\Users\Aixa\Desktop\TUP\Primer año\2C\ProgramacionII\Laboratorio_TP2\Gathospedaje\obj\Debug\Gathospedaje.ReservaForm.resources
+C:\Users\Aixa\Desktop\TUP\Primer año\2C\ProgramacionII\Laboratorio_TP2\Gathospedaje\obj\Debug\Gathospedaje.VerPropiedadForm.resources
+C:\Users\Aixa\Desktop\TUP\Primer año\2C\ProgramacionII\Laboratorio_TP2\Gathospedaje\obj\Debug\Gathospedaje.VerReservas.resources
+C:\Users\Aixa\Desktop\TUP\Primer año\2C\ProgramacionII\Laboratorio_TP2\Gathospedaje\obj\Debug\Gathospedaje.csproj.GenerateResource.cache
+C:\Users\Aixa\Desktop\TUP\Primer año\2C\ProgramacionII\Laboratorio_TP2\Gathospedaje\obj\Debug\Gathospedaje.csproj.CoreCompileInputs.cache
+C:\Users\Aixa\Desktop\TUP\Primer año\2C\ProgramacionII\Laboratorio_TP2\Gathospedaje\obj\Debug\Gathospedaje.exe
+C:\Users\Aixa\Desktop\TUP\Primer año\2C\ProgramacionII\Laboratorio_TP2\Gathospedaje\obj\Debug\Gathospedaje.pdb
+C:\Users\Aixa\Desktop\TUP\Primer año\2C\ProgramacionII\Laboratorio_TP2\Gathospedaje\obj\Debug\Gathospedaje.Graficas.resources
+C:\Users\Aixa\Desktop\TUP\Primer año\2C\ProgramacionII\Laboratorio_TP2\Gathospedaje\obj\Debug\Gathospedaje.AgregarCuenta.resources
+C:\Users\Aixa\Desktop\TUP\Primer año\2C\ProgramacionII\Laboratorio_TP2\Gathospedaje\obj\Debug\Gathospedaje.EditarCuenta.resources
+C:\Users\Aixa\Desktop\TUP\Primer año\2C\ProgramacionII\Laboratorio_TP2\Gathospedaje\obj\Debug\Gathospedaje.Login.resources
